@@ -1,0 +1,37 @@
+{
+  "project": "nautilus-osvaldo",
+  "planVersion": "1.0",
+  "planFile": "PLANO-EXECUCAO.md",
+  "updatedAt": "2026-12-16T00:00:00Z",
+  "currentStage": "E01",
+  "rules": {
+    "executeOnlyCurrentStage": true,
+    "requireRealCommandOutput": true,
+    "noPlaceholders": true,
+    "updatePlanPanelAndCheckpointOnClose": true
+  },
+  "stages": [
+    { "id": "E01", "title": "Bootstrap, infra local e CI", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E02", "title": "Núcleo de domínio + contratos + cliente tipado", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E03", "title": "Fundação de dados e arquivos", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E04", "title": "Identidade, sessão, RBAC/ACL, usuários e auditoria", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E05", "title": "Design system, shell e padrões de UX", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E06", "title": "Cadastros mestres", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E07", "title": "Comercial I — propostas, PDF, envio, portal", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E08", "title": "Comercial II — aceite, OS automática, recebíveis, renovações", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E09", "title": "Operações — OS, agenda, vistoria, timeline, kanban", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E10", "title": "Documentos versionados e biblioteca", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E11", "title": "Protocolos externos", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E12", "title": "Entregas, prontidão e conclusão", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E13", "title": "Financeiro completo", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E14", "title": "Notificações, compromissos, outbox e rotinas", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E15", "title": "Busca global, dashboard e relatórios", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E16", "title": "Administração, settings e backup/restore", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E17", "title": "Hardening: segurança, LGPD, a11y, performance, PWA", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E18", "title": "Verificação total (E2E, concorrência, caos, carga)", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E19", "title": "Go-live", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] },
+    { "id": "E20", "title": "Migração do legado + hypercare (condicional)", "status": "pending", "startedAt": null, "finishedAt": null, "evidence": [] }
+  ],
+  "blockers": [],
+  "decisionsPending": ["DEC-01","DEC-02","DEC-03","DEC-04","DEC-05","DEC-06","DEC-07","DEC-08","DEC-09","DEC-10","DEC-11","DEC-12"]
+}

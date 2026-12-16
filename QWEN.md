@@ -6,6 +6,15 @@
 
 @AGENTS.md
 
+@PLANO-EXECUCAO.md
+
+## Ritual de início (obrigatório)
+1. Ler `EXEC-STATE.json` → `currentStage`.
+2. Ler só a seção dessa etapa no `PLANO-EXECUCAO.md` + §2, §3, §6, §7.
+3. Ler `CHECKPOINT.md` se a etapa estiver em andamento.
+4. Executar apenas essa etapa, provar com comandos reais, marcar como concluída
+   (painel do plano + EXEC-STATE.json + CHECKPOINT.md) e anunciar a próxima.
+
 ## Como o Qwen deve começar neste repositório
 
 1. Rode a partir da **raiz do repositório clonado** (`nautilus-osvaldo-ok/`).

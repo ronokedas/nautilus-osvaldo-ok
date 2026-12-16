@@ -6,6 +6,29 @@
 
 ---
 
+## 0. PROTOCOLO DE EXECUÇÃO — LEIA ANTES DE QUALQUER COISA
+
+**Fonte de verdade da execução:** `PLANO-EXECUCAO.md` (etapas E01–E20) + `EXEC-STATE.json` (estado)
++ `CHECKPOINT.md` (retomada). Este `AGENTS.md` define o **negócio**; o PLANO define a **ordem e o
+critério de pronto**. Conflito de ordem/escopo de etapa → vale o PLANO. Conflito de regra de
+negócio → vale este AGENTS.md e, em último caso, o dono.
+
+**Ritual obrigatório de toda sessão:**
+1. Ler `EXEC-STATE.json` → descobrir `currentStage`.
+2. Ler **somente** a seção dessa etapa no `PLANO-EXECUCAO.md` (+ §2 protocolo, §3 gates, §6 estados, §7 API).
+3. Se `in_progress`, ler `CHECKPOINT.md` e retomar do ponto exato — nunca recomeçar.
+4. Executar **apenas** a etapa atual. Não antecipar a próxima, não pular, não reescrever etapa `done`.
+5. Rodar os comandos de verificação e **colar a saída real**.
+6. Fechar: `[x]` no painel §1 e na seção da etapa, `status:"done"` no `EXEC-STATE.json`,
+   `CHECKPOINT.md` escrito, commit `feat(E0X): ...` + tag `e0X`.
+7. Responder no formato: `✅ ETAPA E0X CONCLUÍDA` → evidência → `⏭️ PRÓXIMA: E0Y` → `❓ Preciso do dono`.
+8. Parar e aguardar o dono se houver gate vermelho ou `DEC-xx` bloqueante.
+
+**Proibido:** mock/placeholder/`href="#"` em produção; dado inventado; float em dinheiro;
+"pronto" sem saída de comando; `docker compose down -v`; commitar `.env`/dumps/uploads;
+mover ou apagar `logo2/`; despejar `logo2/PLANO-RECONSTRUCAO-osvaldo-naval.md` (816 KB) inteiro
+no contexto — consultar por seção, apenas quando necessário.
+
 ## 1. Missão
 
 Construir, **a partir deste repositório**, um sistema web **completo e melhor que o
@@ -46,6 +69,7 @@ do dono.
    - `logo2/embarcações.jpeg` — frota + drawer "Cadastrar Embarcação".
    - `logo2/propostas.jpeg` — propostas + drawer "Nova Proposta Comercial".
    - `logo2/ordens de servico.jpeg` — OS + drawer "Nova Ordem de Serviço".
+   - `logo2/login-tela.jpg` — tela de login (split: foto de porto/navio + formulário "Acesse a Plataforma" com logo, lembrar-me, esqueci a senha).
    Os valores/pessoas nas imagens são **fictícios, só para layout** — nunca copie
    esses dados como seed/conteúdo real.
 5. Se a pasta do sistema atual (legado) estiver acessível na máquina, use-a apenas
@@ -432,9 +456,10 @@ exata. (Plano §10/§24: PEND-001..018.)
 
 ## 13. Primeira tarefa (kickoff)
 
-1. Leia o material da seção 2 (Plano por seções + SUGESTOES completo + imagens).
-2. Escreva um plano curto de implementação (fases da seção 10) e as ADRs que
-   divergirem da seção 7 — sem pedir ao dono para fatiar; apresente e siga.
-3. Faça a fatia 1 (bootstrap) com build/lint/teste verdes e `/healthz` respondendo
-   em banco descartável.
-4. Registre o `CHECKPOINT.md` e continue fatia a fatia até os gates G-01..G-13.
+1. Ler `EXEC-STATE.json` e a etapa `currentStage` em `PLANO-EXECUCAO.md`.
+2. Ler o material de referência da seção 2 **sob demanda** (SUGESTOES completo; plano de auditoria
+   por seção; imagens de `logo2/` como alvo visual — dados delas são fictícios).
+3. Executar a etapa corrente inteira (na primeira vez, **E01 — Bootstrap**), com build/lint/testes
+   verdes e `/healthz` + `/readyz` respondendo em banco descartável.
+4. Fechar pelo rito da seção 0 (marcação tripla + CHECKPOINT + commit/tag + anúncio da próxima).
+5. Seguir etapa por etapa até E19 (go-live). E20 só com autorização expressa e separada.
