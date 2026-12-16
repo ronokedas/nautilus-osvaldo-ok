@@ -102,7 +102,7 @@ Entregue: <3–6 bullets do que já funciona de verdade>
 | VG-13 | Segurança: sessão regenerate, CSRF, CSP, rate limit persistente, segredos fora de repo/log, deps auditadas | checklist + `npm audit` + teste de headers |
 | VG-14 | Operação: deploy reproduzível, `/healthz` + `/readyz`, logs estruturados, rollback testado, runbook e manuais | drill de deploy + rollback |
 
-**DoD de toda etapa** = VG-01 + VG-02 + VG-03 + VG-05 sempre; + os gates listados na etapa; + `CHECKPOINT.md` + `EXEC-STATE.json` atualizados; + tela com estados loading/vazio/erro/sucesso/sem-permissão; + textos PT-BR; + nenhuma regressão nas etapas anteriores.
+**DoD de toda etapa** = VG-01 + VG-02 + VG-03 + VG-05 sempre; + os gates listados na etapa; + `CHECKPOINT.md` + `EXEC-STATE.json` atualizados; + tela com estados loading/vazio/erro/sucesso/sem-permissão; + evidência visual aprovada conforme `DESIGN.md` §9 nos marcos indicados; + textos PT-BR; + nenhuma regressão nas etapas anteriores.
 
 ---
 
@@ -127,7 +127,7 @@ Entregue: <3–6 bullets do que já funciona de verdade>
 ### 4.2 Estrutura de pastas (criada em E01)
 ```
 nautilus-osvaldo-ok/
-├─ AGENTS.md  QWEN.md  CLAUDE.md  PLANO-EXECUCAO.md  EXEC-STATE.json  CHECKPOINT.md
+├─ AGENTS.md  QWEN.md  CLAUDE.md  PLANO-EXECUCAO.md  DESIGN.md  EXEC-STATE.json  CHECKPOINT.md
 ├─ logo2/                      # INTOCÁVEL — referência visual e auditoria
 ├─ apps/
 │  ├─ api/
@@ -258,6 +258,7 @@ R1 todos os itens concluídos · R2 todo documento com versão revisada **e** ap
 **Padrões:** formulário em **drawer lateral direito** com seções e obrigatórios marcados; tabela com busca/filtro/paginação server-side; toda tela com loading/vazio/erro/sucesso/sem-permissão; `/dashboard/summary` **mínimo real** (contagens reais) que E15 substitui.
 **Testes:** componentes (render, validação, loading, erro, cancelamento); axe sem violação crítica; navegação por teclado; snapshot visual do shell; teste de "nenhum botão sem handler real".
 **Concluída quando:** shell navegável em desktop e mobile com sessão real; catálogo de componentes documentado em rota dev-only.
+**Gate visual (obrigatório):** login, shell, dashboard mínimo e 1 CRUD completo (ex.: Clientes com drawer) fiéis às imagens de `logo2/` conforme `DESIGN.md` §6–§9 — prints desktop 1920×1080 e mobile 390×844 em `docs/visual/`, comparação registrada com a referência e aprovação do dono no `CHECKPOINT.md`. Sem aprovação visual, a E05 não fecha e E06+ não começam (o visual congela aqui).
 **Próxima:** E06.
 
 ### E06 — Cadastros mestres

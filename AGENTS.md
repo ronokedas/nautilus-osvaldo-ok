@@ -49,7 +49,11 @@ do dono.
 2. **`logo2/SUGESTOES_MELHORIA.md`** — completo. Prioridades da equipe (alertas do
    Osvaldo, fluxo de vistoria, documentos versionados, aprovação externa, entrega
    pelo Lucas, visibilidade de status).
-3. **`logo2/PLANO-RECONSTRUCAO-osvaldo-naval.md`** — auditoria profunda do sistema
+3. **`DESIGN.md`** — especificação visual completa (tokens extraídos das imagens,
+   shell, padrões de página/drawer, telas de referência, mobile e gate visual).
+   O sistema novo deve ter **a aparência das imagens de `logo2/`** reaplicada via
+   esses tokens — leia antes da E01 e de novo na E04/E05.
+4. **`logo2/PLANO-RECONSTRUCAO-osvaldo-naval.md`** — auditoria profunda do sistema
    atual (~6.100 linhas). **Não despeje o arquivo inteiro de uma vez.** Leia por
    seções com busca/limite. Seções essenciais:
    - §1 Resumo e prontidão, §3 Inventário de capacidades (CAP-001..025)
@@ -60,7 +64,7 @@ do dono.
    - §16–§26 auditoria de backend/banco/fluxos; §21 achados críticos (ACH-001..018)
      e decisões; §22 arquitetura recomendada; §23 gates de verificação (G-01..G-13);
      §24 pendências (PEND-001..018)
-4. **Imagens em `logo2/`** — abra todas. São **mockups de referência visual do
+5. **Imagens em `logo2/`** — abra todas. São **mockups de referência visual do
    sistema-alvo** (layout/identidade), não capturas de dados reais:
    - `logo2/logo-ok.png` — logo oficial: "N" azul-marinho com onda azul→turquesa +
      NAUTILUS / ENGENHARIA NAVAL.
@@ -72,7 +76,7 @@ do dono.
    - `logo2/login-tela.jpg` — tela de login (split: foto de porto/navio + formulário "Acesse a Plataforma" com logo, lembrar-me, esqueci a senha).
    Os valores/pessoas nas imagens são **fictícios, só para layout** — nunca copie
    esses dados como seed/conteúdo real.
-5. Se a pasta do sistema atual (legado) estiver acessível na máquina, use-a apenas
+6. Se a pasta do sistema atual (legado) estiver acessível na máquina, use-a apenas
    como referência de comportamento (rotas, schema, regras). **Não copie código
    legado sem entender** e nunca leia/expoda `.env`, dumps ou backups.
 
@@ -204,6 +208,9 @@ pagamento/NF/estorno para admin+financeiro.
 
 ## 6. Telas e identidade visual (alvo de design)
 
+A especificação visual completa — tokens, shell, padrões de página/drawer, telas de
+referência, mobile e o **gate visual** (prints desktop/mobile aprovados pelo dono
+antes de avançar) — está em **`DESIGN.md`** (§9). Leia-a junto deste arquivo.
 Use as imagens de `logo2/` como referência de layout e evolua a partir delas
 (direção do Plano §7.10–7.11: telas/rotas SCR-001..020: login, overview, clients,
 vessels, registrations, proposals, renewals, service-orders, detalhe da OS,

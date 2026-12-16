@@ -11,10 +11,11 @@
 - `AGENTS.md`: novo §0 "Protocolo de Execução" (ritual de sessão e fechamento) e §13 (kickoff) atualizado para executar a etapa corrente do plano.
 - `QWEN.md`: passa a importar também `@PLANO-EXECUCAO.md` e registra o ritual de início.
 - `CLAUDE.md`, `.github/copilot-instructions.md` e `.cursor/rules/nautilus.mdc`: mesmas regras para Claude, GitHub Copilot e Cursor.
+- `DESIGN.md`: especificação visual completa extraída das imagens de `logo2/` (tokens navy/teal, shell, drawer de formulários, telas de referência, mobile/cockpit, acessibilidade e **gate visual** §9 com prints desktop/mobile aprovados pelo dono). `PLANO-EXECUCAO.md` E05 passou a exigir esse gate; sem aprovação visual, E06+ não começam.
 
 ## Arquivos criados/alterados
 
-- Criados: `PLANO-EXECUCAO.md`, `EXEC-STATE.json`, `CLAUDE.md`, `CHECKPOINT.md`, `.github/copilot-instructions.md`, `.cursor/rules/nautilus.mdc`
+- Criados: `PLANO-EXECUCAO.md`, `DESIGN.md`, `EXEC-STATE.json`, `CLAUDE.md`, `CHECKPOINT.md`, `.github/copilot-instructions.md`, `.cursor/rules/nautilus.mdc`
 - Alterados: `AGENTS.md` (§0 e §13), `QWEN.md` (import do plano + ritual)
 - `logo2/login-tela.jpg` incluído como referência visual da tela de login; demais arquivos de `logo2/` intocados (referência visual/auditoria). Restante do sistema local não versionado neste repo.
 

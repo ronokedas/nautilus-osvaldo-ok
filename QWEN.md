@@ -8,6 +8,8 @@
 
 @PLANO-EXECUCAO.md
 
+@DESIGN.md
+
 ## Ritual de início (obrigatório)
 1. Ler `EXEC-STATE.json` → `currentStage`.
 2. Ler só a seção dessa etapa no `PLANO-EXECUCAO.md` + §2, §3, §6, §7.

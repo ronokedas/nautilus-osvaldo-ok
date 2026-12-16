@@ -8,6 +8,8 @@
     "executeOnlyCurrentStage": true,
     "requireRealCommandOutput": true,
     "noPlaceholders": true,
+    "requireVisualEvidence": true,
+    "visualSpec": "DESIGN.md",
     "updatePlanPanelAndCheckpointOnClose": true
   },
   "stages": [
